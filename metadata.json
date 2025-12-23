@@ -1,0 +1,7 @@
+{
+  "name": "WonderWorld: AI Discovery",
+  "description": "An interactive, children-friendly educational gaming app where AI Sparky guides kids through magical stories and brain-teasing puzzles.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
